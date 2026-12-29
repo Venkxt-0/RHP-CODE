@@ -11,9 +11,7 @@ void solve(){
 			if(grid[row][col] == 'R'){
 				q.push(make_tuple(row, col, 0));
 			}
-		}
-	
-	
+									        
 	while(!q.empty()){
 		auto[row, col, hops] = q.front();
 		q.pop();
